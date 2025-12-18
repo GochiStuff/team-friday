@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+openai
+faiss-cpu
+sentence-transformers
+numpy
+tiktoken
